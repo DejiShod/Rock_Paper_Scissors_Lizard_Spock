@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_logo_desc">Rock Paper Scissors Lizard Spock Logo</string>
+    <string name="app_name">Rock Paper Scissors Lizard Spock</string>
+
+
+    <string name="title_main">Rock, Paper, Scissors, Lizard, Spock</string>
+    <string name="play_game">Play Game</string>
+    <string name="preferences">Preferences</string>
+    <string name="instructions">Instructions</string>
+    <string name="about">About</string>
+    <string name="game_result">You chose %1$s\nComputer chose %2$s\n\n%3$s</string>
+
+    <string name="choose_move_with_name">%1$s, choose your move</string>
+    <string name="rock">Rock</string>
+    <string name="paper">Paper</string>
+    <string name="scissors">Scissors</string>
+    <string name="lizard">Lizard</string>
+    <string name="spock">Spock</string>
+    <string name="quit">Quit Game</string>
+
+    <string name="preferences_title">Preferences</string>
+    <string name="dark_mode">Enable Dark Mode</string>
+
+    <string-array name="difficulty_levels">
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+    </string-array>
+
+    <string name="back_to_main">Back to Main Menu</string>
+    <string name="help_text">
+        RULES:\n\n
+        • Scissors cuts Paper\n
+        • Paper covers Rock\n
+        • Rock crushes Lizard\n
+        • Lizard poisons Spock\n
+        • Spock smashes Scissors\n
+        • Scissors decapitates Lizard\n
+        • Lizard eats Paper\n
+        • Paper disproves Spock\n
+        • Spock vaporizes Rock\n
+        • Rock crushes Scissors
+    </string>
+</resources>
